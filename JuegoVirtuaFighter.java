@@ -37,7 +37,7 @@ public class JuegoVirtuaFighter {
     public static void main(String[] args) {
         try (Scanner sc = new Scanner(System.in)) {
 
-            System.out.println(" Bienvenido a VIRTUA FIGHTER 4 🎮");
+            System.out.println(" Bienvenido a VIRTUA FIGHTER 4 ");
             System.out.println("Elige tu luchador (1: Akira, 2: Pai, 3: Lau, 4: Kage): ");
             int p1 = sc.nextInt();
 
