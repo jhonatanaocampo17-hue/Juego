@@ -3,8 +3,8 @@ import java.util.Random;
 public class Personaje {
     private Luchador luchador;
     private int puntosDeVida;
-    private final int MAX_DANO = 30;
-    private final int MIN_DANO = 10;
+    private final int MAX_DANO = 25;
+    private final int MIN_DANO = 15;
 
     public Personaje(Luchador luchador) {
         this.luchador = luchador;
